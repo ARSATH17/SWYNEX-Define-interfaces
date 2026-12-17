@@ -1,0 +1,15 @@
+TEST ID: T03
+TEST NAME: Invalid value test
+INPUT FILE: validation/invalid-test.csv
+OUTPUT FILE: validation/invalid-output.csv
+
+EXPECTED RESULT:
+The program should reject a record with a negative sensor value.
+
+ACTUAL RESULT:
+Invalid record at data row 1.
+Total records: 1
+Valid records: 0
+Invalid records: 1
+
+STATUS: PASS

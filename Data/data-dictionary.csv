@@ -1,0 +1,9 @@
+```csv
+field,example,meaning_or_unit
+sample_id,SAMPLE-0001,Synthetic identifier; preserve as text
+timestamp,2026-01-01T08:00:00Z,ISO 8601 date/time in UTC
+sensor,voltage,Fictional sensor type
+value,42,Voltage in V; Current in A; Temperature in °C
+threshold,60,Threshold in the same unit as the sensor value
+status,open,Fictional status: open/pending/closed
+```
